@@ -167,7 +167,6 @@ export default function ActivityPage({ activity }: ActivityPageProps) {
                 <h2 className="text-3xl font-bold text-foreground mb-2 flex items-center gap-3">
                   Block Diagram & Architecture
                 </h2>
-                <p className="text-muted-foreground">Upload or create your system architecture diagram</p>
               </div>
             </div>
           </div>
